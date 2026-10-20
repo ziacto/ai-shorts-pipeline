@@ -1,5 +1,4 @@
 
-.env
 client_secret.json
 
 CLAUDE.md
@@ -45,3 +44,5 @@ skills-lock.json
 
 
 .pytest_cache/
+config.bat
+node_modules
